@@ -1,0 +1,35 @@
+﻿Spectral collection,Code,Date of sample collection,Clinical diagnosis (AD/Control),Relationship with AD patient,Gender (F/M),Date of birth,Ethnicity,Education,Family history of AD (Y/N)
+no cellular material,MP01,2/3/2021,control,daughter,F,4/21/1963,White,High School,yes
+got spectra,MP02,2/3/2021,AD,na,F,7/8/1937,White,uk,yes
+got spectra,MP03,2/10/2021,AD,NA,M,6/29/1932,white,High School,no
+got spectra,MP04,2/10/2021,control,SPOUSE,F,12/18/1929,white,,no
+got spectra,MP05,2/17/2021,AD,na,F,10/2/1945,White,,yes
+no cellular material,MP06,2/17/2021,control,spouse,M,5/2/1942,White,High School,no
+got spectra,MP07,2/23/2021,control,daughter,F,UKN,White,Bachelors degree,yes
+got spectra,MP08,2/23/2021,AD,na,F,8/17/1942,White,prefer not to answer,no
+got spectra,MP09,2/24/2021,AD,na,M,11/14/1945,white,Masters degree,no
+no cellular material,MP10,2/24/2021,control,SPOUSE,F,11/29/1946,White,Bachelors degree,yes
+no cellular material,MP11,3/3/2021,control,daughter,F,UKN,White,Bachelors degree,yes
+got spectra,MP12,3/3/2021,AD,na,F,2/21/1934,White,High School,no
+got spectra,MP13,3/16/2021,AD,na,M,6/3/1936,White,high school,no
+got spectra,MP14,3/16/2021,Control,daughter,F,UKN,White,high school,no
+got spectra,MP15,6/3/2021,control,Son,M,57yrs,White,High School,yes
+got spectra,MP16,6/3/2021,AD,na,M,3/27/1934,White,High School,yes
+got spectra,MP17,6/8/2021,control,daughetr,F,49,White,Bachelors degree,yes
+got spectra,MP18,6/8/2021,AD,na,F,1/21/1940,White,High school,yes
+got spectra,MP19,6/8/2021,Control,daughter,F,8/2/1970,white,High School,yes
+got spectra,MP20,6/8/2021,AD,na,F,5/24/1947,white,High school,no
+got spectra,MP21,6/17/2021,control,SPOUSE,M,75yrs,White,High School,no
+got spectra,MP22,6/17/2021,AD,na,F,10/6/1940,White,High School,no
+got spectra,MP23,6/23/2021,AD,NA,F,12/23/1948,White,Bachelors degree,no
+got spectra,MP24,6/23/2021,control,SPOUSE,M,UNK,White,High School,no
+no cellular material,MP25,7/7/2021,control,SPOUSE,M,74yrs,White,Bachelors degree,yes
+got spectra,MP26,7/7/2021,AD,na,F,4/22/1948,White,High School,yes
+got spectra,MP27,7/14/2021,AD,NA,F,4/29/1941,White,unk,no
+got spectra,MP28,7/14/2021,control,SPOUSE,m,81yrs,White,unk,no
+got spectra,MP29,7/15/2021,AD,NA,F,7/28/1959,White,High School,unsure
+got spectra,MP30,7/15/2021,control,SPOUSE,M,59yrs,White,High School,no
+got spectra,MP31,8/4/2021,AD,NA,F,9/6/1943,White,did not attend high school,yes
+got spectra,MP32,8/4/2021,control,SPOUSE,M,72yrs,White,High School,no
+got spectra,MP33,8/6/2021,AD,NA,M,12/27/1940,White,High School,no
+got spectra,MP34,8/6/2021,control,SPOUSE,F,UNK,White,High School,no
