@@ -1,6 +1,7 @@
 # FTIR Data Analysis Project
 
-This project focuses on the analysis of FTIR (Fourier Transform Infrared) spectroscopy data to differentiate between Alzheimer's Disease (AD) patients and Control subjects. It includes pipelines for data preprocessing, visualization, and machine learning modeling.
+This project focuses on the analysis of FTIR (Fourier Transform Infrared) spectroscopy data to differentiate between Alzheimer patients and Control subjects. It includes pipelines for data preprocessing, visualization, and machine learning modeling.
+The data I used here is available at the publicly accessible data repository Figshare (https://figshare.com/articles/dataset/ATR-FTIR_data_of_buccal_cells_-_OPUS/22048109).
 
 ## Project Structure
 
